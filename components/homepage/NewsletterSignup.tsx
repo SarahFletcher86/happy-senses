@@ -54,22 +54,27 @@ export function NewsletterSignup() {
           </h2>
 
           <p className="mt-4 text-[15px] leading-[1.7] text-[var(--mid-gray)] dark:text-[#C8C0B2]">
-            A weekly email for neurodivergent and sensory-sensitive humans — one good ND story, the freshest
-            sensory-friendly venues, and one product worth knowing about. From someone who gets it.
+            A weekly email for neurodivergent and sensory-sensitive humans — a good-news story,
+            one helpful Journal read, a small directory update, and the occasional product worth knowing about.
+            From someone who gets it.
           </p>
 
           <ul className="mt-6 space-y-2.5 text-left">
             <li className="flex items-start gap-2.5 text-[14px] leading-[1.6] text-[var(--charcoal)] dark:text-[#F5EFE5]">
               <span className="mt-[3px] flex-shrink-0 text-[var(--gentle-green)] dark:text-[#B5DCB5]">—</span>
-              <span>A neuro-affirming story — proof the world is bigger than we were told</span>
+              <span>A neuro-affirming happy-news story — proof the world is bigger than we were told</span>
             </li>
             <li className="flex items-start gap-2.5 text-[14px] leading-[1.6] text-[var(--charcoal)] dark:text-[#F5EFE5]">
               <span className="mt-[3px] flex-shrink-0 text-[var(--gentle-green)] dark:text-[#B5DCB5]">—</span>
-              <span>The freshest sensory-friendly venues — added this week</span>
+              <span>One useful Journal read for calmer outings, better context, or feeling less alone</span>
             </li>
             <li className="flex items-start gap-2.5 text-[14px] leading-[1.6] text-[var(--charcoal)] dark:text-[#F5EFE5]">
               <span className="mt-[3px] flex-shrink-0 text-[var(--gentle-green)] dark:text-[#B5DCB5]">—</span>
-              <span>One product worth knowing — when it&rsquo;s actually worth it</span>
+              <span>A short directory update — new places, useful signals, or community-submitted finds</span>
+            </li>
+            <li className="flex items-start gap-2.5 text-[14px] leading-[1.6] text-[var(--charcoal)] dark:text-[#F5EFE5]">
+              <span className="mt-[3px] flex-shrink-0 text-[var(--gentle-green)] dark:text-[#B5DCB5]">—</span>
+              <span>One product worth knowing — only when it&rsquo;s actually worth it</span>
             </li>
           </ul>
 
