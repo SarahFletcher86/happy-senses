@@ -8,7 +8,7 @@ import { ThemeControls } from './ThemeControls';
 
 const navLinks = [
   { href: '/directory', label: 'Directory' },
-  { href: 'https://blog.happysenses.ca', label: 'The Journal', external: true },
+  { href: '/blog', label: 'The Journal' },
   { href: '/about', label: 'About' },
 ];
 
@@ -17,7 +17,7 @@ function NewsletterLink({ onClick }: { onClick?: () => void }) {
     <a
       href="/#newsletter"
       onClick={onClick}
-      className="inline-flex items-center justify-center gap-1.5 rounded-[999px] border border-[var(--calm-teal)] bg-[var(--calm-teal)] px-6 py-3 text-[15px] font-semibold text-white transition hover:bg-[var(--calm-teal-deep)] dark:border-[var(--dark-cta-teal)] dark:bg-[var(--dark-cta-teal)] dark:text-[#141A20] dark:hover:bg-[#8FE0DF]"
+      className="inline-flex items-center justify-center gap-1.5 rounded-[999px] border border-[var(--calm-teal)] bg-[var(--calm-teal)] px-6 py-3 text-center text-[15px] font-semibold text-white transition hover:bg-[var(--calm-teal-deep)] dark:border-[var(--dark-cta-teal)] dark:bg-[var(--dark-cta-teal)] dark:text-[#141A20] dark:hover:bg-[#8FE0DF]"
     >
       Get the Newsletter
     </a>
@@ -27,17 +27,11 @@ function NewsletterLink({ onClick }: { onClick?: () => void }) {
 function PrimaryNav({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <>
-      {navLinks.map((link) =>
-        link.external ? (
-          <a key={link.href} href={link.href} target="_blank" rel="noreferrer" onClick={onNavigate}>
-            {link.label}
-          </a>
-        ) : (
-          <Link key={link.href} href={link.href} onClick={onNavigate}>
-            {link.label}
-          </Link>
-        )
-      )}
+      {navLinks.map((link) => (
+        <Link key={link.href} href={link.href} onClick={onNavigate}>
+          {link.label}
+        </Link>
+      ))}
     </>
   );
 }

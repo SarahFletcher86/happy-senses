@@ -7,11 +7,13 @@ import { NewsletterSignup } from '@/components/homepage/NewsletterSignup';
 import { JournalTeaser } from '@/components/homepage/JournalTeaser';
 import { SiteFooter } from '@/components/venues/SiteFooter';
 import { fetchFeaturedVenues, fetchCityCounts } from '@/lib/featured';
+import { getAllPosts } from '@/lib/blog';
 
 export default async function HomePage() {
-  const [featuredVenues, cityCounts] = await Promise.all([
+  const [featuredVenues, cityCounts, posts] = await Promise.all([
     fetchFeaturedVenues(),
     fetchCityCounts(),
+    getAllPosts(),
   ]);
 
   const totalVenues =
@@ -25,7 +27,7 @@ export default async function HomePage() {
       <PillarCities cityCounts={cityCounts} />
       <ValueBlocks />
       <NewsletterSignup />
-      <JournalTeaser />
+      <JournalTeaser posts={posts} />
       <SiteFooter />
     </main>
   );

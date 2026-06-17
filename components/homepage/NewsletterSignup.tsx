@@ -54,7 +54,7 @@ export function NewsletterSignup() {
           </h2>
 
           <p className="mt-4 text-[15px] leading-[1.7] text-[var(--mid-gray)] dark:text-[#C8C0B2]">
-            A weekly email for neurodivergent and sensory-sensitive humans — one good ND story, fresh
+            A weekly email for neurodivergent and sensory-sensitive humans — one good ND story, the freshest
             sensory-friendly venues, and one product worth knowing about. From someone who gets it.
           </p>
 
