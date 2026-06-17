@@ -40,6 +40,7 @@ const themeInitScript = `
 `;
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://happysenses.ca'),
   title: 'Happy Senses',
   description: 'Sensory-friendly spaces for everyone.',
 };

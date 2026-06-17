@@ -45,14 +45,9 @@ export function SiteFooter() {
               Read &amp; Listen
             </h3>
             <div className="grid gap-2.5 text-[14px] text-[var(--mid-gray)] dark:text-[#C8C0B2]">
-              <a
-                href="https://blog.happysenses.ca"
-                target="_blank"
-                rel="noreferrer"
-                className="transition hover:text-[var(--calm-teal)] dark:hover:text-[#6FCFCE]"
-              >
+              <Link href="/blog" className="transition hover:text-[var(--calm-teal)] dark:hover:text-[#6FCFCE]">
                 The Journal
-              </a>
+              </Link>
               <Link href="/#newsletter" className="transition hover:text-[var(--calm-teal)] dark:hover:text-[#6FCFCE]">
                 Quiet Hours newsletter
               </Link>
